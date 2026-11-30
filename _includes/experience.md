@@ -17,7 +17,7 @@
 
 <h2 id="education">Education</h2>
 
-- **Ph.D. in Genomics and Computational Biology** <br> *University of Pennsylvania* (09/2023 - Present)
-- **M.A. in Statistics and Data Science** <br> *The Wharton School of the University of Pennsylvania* (09/2023 - 06/2026)
-- **Visiting Undergraduate Students Program** <br> *Harvard University* (01/2022 - 07/2022)
-- **B.A. in Biology Science** <br> *Wuhan University* (09/2019 - 06/2023)
+- **Ph.D. in Genomics and Computational Biology** <br> *University of Pennsylvania* (09/2023 - Present) <br> GPA: 3.98/4.0 · Advisors: Mingyao Li, Yanxiang Deng
+- **M.A. in Statistics and Data Science** <br> *The Wharton School of the University of Pennsylvania* (09/2023 - 07/2026) <br> GPA: 3.98/4.0
+- **Visiting Undergraduate Students Program and Summer School** <br> *Harvard University* (01/2022 - 08/2022) <br> GPA: 3.87/4.0
+- **B.S. in Biological Sciences** <br> *Wuhan University* (09/2019 - 06/2023) <br> GPA: 3.98/4.0 · Major GPA: 3.99/4.0 · Ranking: 1/142

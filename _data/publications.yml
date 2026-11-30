@@ -9,9 +9,10 @@ main:
 
   - title: "Computational Landscape and Emerging Frontiers in Spatial Omics"
     authors: <strong><u>Liran Mao</u></strong>*, Chuxuan Li*, Shunzhou Jiang, Wei Li, Kaitian Jin, Nancy R. Zhang, Mingyao Li#
-    conference_short: Under review
-    conference: Under review at <em>The Annals of Applied Statistics</em>.
+    conference_short: AOAS
+    conference: <em>The Annals of Applied Statistics</em>, accepted (2026).
     pdf:
+    page: https://liranmao.github.io/spatial-omics-methods-catalog/
     notes:
     image: ./assets/img/paper6_spatialomics.png
 
@@ -46,6 +47,14 @@ main:
     pdf: https://doi.org/10.64898/2026.03.03.709303
     notes:
     image: ./assets/img/paper3_2026bioRxiv_spatial.jpg
+
+  - title: "Cross-Modality Registration of Spatial Transcriptomics, Multiplexed Imaging, and Histology with PHARAOH"
+    authors: Sicong Yao#, Shunzhou Jiang, <strong><u>Liran Mao</u></strong>, Zehua Jing, Wei Li, Yoshiaki Yamamoto, Bernhard Dumoulin, Nadja Sachs, Lars Maegdefessel, Katalin Susztak, Linghua Wang, Humam Kadara, Mingyao Li#
+    conference_short: Under review
+    conference: Under review at <em>Nature Communications</em>.
+    pdf:
+    notes:
+    image: ./assets/img/paper7_pharaoh.png
 
   - title: "HistoSweep enables cellular-resolution tissue quality control for gigapixel images in digital pathology and spatial omics"
     authors: Amelia Schroeder, Xiaokang Yu, Wei Li, Musu Yuan, <strong><u>Liran Mao</u></strong>, Jiyuan Yang, Nadja Sachs, Bernhard Dumoulin, George X. Xu, Xunda Luo, Alexander Huang, Katalin Susztak, Tae Hyun Hwang, Humam Kadara, Lars Maegdefessel, Jiyang Yu, Mingyao Li
