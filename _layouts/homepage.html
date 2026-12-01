@@ -38,6 +38,8 @@
   <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
   {% endif %}
   <link rel="stylesheet" href="./assets/css/nav.css">
+  <link rel="stylesheet" href="./assets/css/motion.css">
+  <script>if ("IntersectionObserver" in window) document.documentElement.classList.add("motion");</script>
 
 </head>
 
@@ -201,6 +203,30 @@
       },
       "retina_detect": true
     });
+  </script>
+  <script>
+    // Page motion: reveal on scroll, heading bar draw-in, active menu underline
+    (function () {
+      if (!document.documentElement.classList.contains("motion")) return;
+      var items = document.querySelectorAll("section > ul > li, section .publications li, section > p");
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { el.classList.add("rv"); io.observe(el); });
+      document.querySelectorAll("section h2").forEach(function (el) { io.observe(el); });
+
+      var links = [].slice.call(document.querySelectorAll(".topnav a.normal"));
+      var secs = links.map(function (a) { return document.querySelector(a.getAttribute("href")); });
+      function updateActive() {
+        var y = window.scrollY + 120, k = 0;
+        secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top + window.scrollY <= y) k = i; });
+        links.forEach(function (a, i) { a.classList.toggle("active", i === k); });
+      }
+      window.addEventListener("scroll", updateActive, { passive: true });
+      updateActive();
+    })();
   </script>
 </body>
 
